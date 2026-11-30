@@ -8,6 +8,7 @@
     <button class="button" id="mainButton">Mine</button>
     
     <p id = "counter" class = "score"><bold>$0</bold></p>
+    <button id="sell" class="sell">Sell</button>
 
     <table class = "shoptable">
         <tr id= "shop1" style="background-color:#3a3634">
@@ -20,34 +21,119 @@
             <td>$200</td>
             <td id="gloveCount">0</td>
         </tr>
+        <tr id="shop3" style="background-color: #3a3634;">
+            <td>Backpack</td>
+            <td>$500</td>
+            <td id="backpackCount">0</td>
+        </tr>
+        <tr id="shop4" style="background-color: #3a3634";>
+            <td>Miner</td>
+            <td>$1500</td>
+            <td id="minerCount">0</td>
+        </tr>
+        <tr id="shop5" style="background-color: #3a3634";>
+            <td>Dog</td>
+            <td>$5000</td>
+            <td id="dogCount">0</td>
+        </tr>
+        <tr id= "shop6" style="background-color:#3a3634">
+            <td>Pickaxe</td>
+            <td>$10000</td>
+            <td id="pickaxeCount">0</td>
+        </tr>
+        <tr id="shop7" style="background-color:#3a3634">
+            <td>Helmet</td>
+            <td>$15000</td>
+            <td id="helmetCount">0</td>
+        </tr>
+        <tr id="shop8" style="background-color: #3a3634;">
+            <td>Wheelbarrow</td>
+            <td>$35000</td>
+            <td id="wheelbarrowCount">0</td>
+        </tr>
+        <tr id="shop9" style="background-color: #3a3634";>
+            <td>Excavator</td>
+            <td>$50000</td>
+            <td id="excavatorCount">0</td>
+        </tr>
+        <tr id="shop10" style="background-color: #3a3634";>
+            <td>Cat</td>
+            <td>$75000</td>
+            <td id="catCount">0</td>
+        </tr>
+        <tr id= "shop11" style="background-color:#3a3634">
+            <td>Drill</td>
+            <td>$100000</td>
+            <td id="drillCount">0</td>
+        </tr>
+        <tr id="shop12" style="background-color:#3a3634">
+            <td>Mask</td>
+            <td>$150000</td>
+            <td id="maskCount">0</td>
+        </tr>
+        <tr id="shop13" style="background-color: #3a3634;">
+            <td>Truck</td>
+            <td>$500000</td>
+            <td id="truckCount">0</td>
+        </tr>
+        <tr id="shop14" style="background-color: #3a3634";>
+            <td>Drill car</td>
+            <td>$750000</td>
+            <td id="drillCarCount">0</td>
+        </tr>
+        <tr id="shop15" style="background-color: #3a3634";>
+            <td>Kitten</td>
+            <td>$1000000</td>
+            <td id="kittenCount">0</td>
+        </tr>
     </table>
+
+    <p id="ops" class="ops">Ore per second: 0</p>
+    
+    <button class="upgradeButton" id="upgradeButton">
+        Upgrades
+    </button>
     
     <button class="inventoryButton" id="inventory">Inventory</button>
+    <p id = "space" class="space">0/40</p>
     <table class="inventoryTable" id="slots">
         <tr class="inventorySpaces" style="background-color:#3a3634">
             <td style="width:3vw"><img src="Art/dirtArt.png"></td>
-            <td id="dirt">0</td>
-            <td style="width:3vw">Stone</td>
-            <td id="stone">0</td>
-            <td style="width:3vw">Iron</td>
-            <td id="iron">0</td>
-            <td style="width:3vw">Quartz</td>
-            <td id="quartz">0</td>
-            <td style="width:3vw">Coal</td>
-            <td id="coal">0</td>
+            <td id="dirt" style="width:17vw">0</td>
+            <td style="width:3vw"><img src="Art/stoneArt.png"></td>
+            <td id="stone" style="width:17vw">0</td>
+            <td style="width:3vw"><img src="Art/ironArt.png"></td>
+            <td id="iron" style="width:17vw">0</td>
+            <td style="width:3vw"><img src="Art/quartzArt.png"></td>
+            <td id="quartz" style="width:17vw">0</td>
+            <td style="width:3vw"><img src="Art/coalArt.png"></td>
+            <td id="coal" style="width:17vw">0</td>
         </tr>
         <tr class="inventorySpaces" style="background-color:#3a3634">
-            <td><img src="Art/copperArt.png"w></td>
+            <td><img src="Art/copperArt.png"></td>
             <td id="copper">0</td>
-            <td>Gold</td>
+            <td><img src="Art/goldArt.png"></td>
             <td id="gold">0</td>
-            <td>Emerald</td>
+            <td><img src="Art/emeraldArt.png"></td>
             <td id="emerald">0</td>
-            <td>Diamond</td>
+            <td><img src="Art/diamondArt.png"></td>
             <td id="diamond">0</td>
-            <td class="Hidden">Metite</td>
+            <td class="Hidden"><img style="visibility: hidden;" src="Art/metiteArt.png"></td>
             <td class="Hidden" id="metite">0</td>
         </tr>
     </table>
+    <button id="map" class="map">Map</button>
+    <button style="top: 430px" id="adminB">Enter</button>
+    <div class="mapContainer">
+        <img src="Art/mapArt.png" class="mapArt" id="mapArt" usemap="#mineMap">
+        <map name="mineMap">
+            <area shape="circle" coords="50,50,75" id="depth1">
+            <area shape="circle" coords="370,150,75" id="depth2">
+            <area shape="circle" coords="580,250,75" id="depth3">
+            <area shape="circle" coords="800,330,75" id="depth4">
+            <area shape="circle" coords="1160,425,75" id="depth5">
+        </map>
+        <p class="depthCost" id="depthCost">Cost: $0</p>
+    </div>
     <script src="script.js"></script>
-</body>
+</body>>
