@@ -151,9 +151,11 @@ button.addEventListener("click", function() {
         button.style.left = "44vw";
         button.style.top = "44vh";
         button.style.fontSize = "3vw";
+        mineArt.src = "Art/mineClickArt.png";
+        isMine = true;
         setTimeout(resize, 100);
         newOre += (1 + (shovelCount/2) + (pickaxeCount * 5) + (drillCount * 20)) * (1 + (gloveCount/10) + (pickaxeCount/2) + (maskCount * 3))
-        for (Math.floor(newOre); newOre > 0; newOre -= 1) {
+        for (Math.floor(newOre); newOre >= 1; newOre -= 1) {
             if (inventoryCount >= inventorySpace) {
                 newOre = 0;
             } else {
@@ -161,25 +163,27 @@ button.addEventListener("click", function() {
             };
         }
         document.getElementById("space").innerHTML = inventoryCount + "/" + inventorySpace;
-        mineArt.src = "Art/mineClickNormalArt.png"
     } else {
         inventory.style.background = "#810000";
         document.getElementById("space").style.background = "#810000";
-        setTimeout(inventoryColReset, 500)
+        setTimeout(inventoryReset, 500)
     }
 });
-function inventoryColReset() {
+function inventoryReset() {
     inventory.style.background = "#3a3634";
     document.getElementById("space").style.background = "#3a3634";
-    mineArt.src = "Art/mineNotClickedArt.png";
 };
 button.addEventListener("mouseover", function() {
-    button.style.backgroundColor = "#282524";
-    mineArt.src = "Art/mineHoveredArt.png";
+    if (!isMine) {
+        button.style.backgroundColor = "#282524";
+        mineArt.src = "Art/mineHoveredArt.png";
+    };
 });
 button.addEventListener("mouseout", function() {
-    button.style.backgroundColor = "#3a3634";
-    mineArt.src = "Art/mineNotClickedArt.png";
+    if (!isMine) {
+        button.style.backgroundColor = "#3a3634";
+        mineArt.src = "Art/mineNotClickedArt.png";
+    };
 });
 function resize() {
     button.style.width = "14vw";
@@ -187,6 +191,8 @@ function resize() {
     button.style.left = "43vw";
     button.style.top = "43vh";
     button.style.fontSize = "3.75vw";
+    mineArt.src = "Art/mineHoveredArt.png";
+    isMine = false;
 }
 
 //inventory
