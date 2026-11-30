@@ -25,6 +25,7 @@ const depth3 = document.getElementById("depth3");
 const depth4 = document.getElementById("depth4");
 const depth5 = document.getElementById("depth5");
 const depthCost = document.getElementById("depthCost");
+const mineArt = document.getElementById("mineArt");
 let shovelCount = 0;
 let gloveCount = 0;
 let backpackCount = 0;
@@ -67,6 +68,7 @@ let depth2Cost = 10000;
 let depth3Cost = 75000;
 let depth4Cost = 100000;
 let depth5Cost = 1000000;
+let isMine = false;
 
 //inventory variables
 const inventory = document.getElementById("inventory");
@@ -152,13 +154,14 @@ button.addEventListener("click", function() {
         setTimeout(resize, 100);
         newOre += (1 + (shovelCount/2) + (pickaxeCount * 5) + (drillCount * 20)) * (1 + (gloveCount/10) + (pickaxeCount/2) + (maskCount * 3))
         for (Math.floor(newOre); newOre > 0; newOre -= 1) {
-            if (inventoryCount >= 40) {
+            if (inventoryCount >= inventorySpace) {
                 newOre = 0;
             } else {
                 mine(mineLevel,depth);
             };
         }
         document.getElementById("space").innerHTML = inventoryCount + "/" + inventorySpace;
+        mineArt.src = "Art/mineClickNormalArt.png"
     } else {
         inventory.style.background = "#810000";
         document.getElementById("space").style.background = "#810000";
@@ -168,12 +171,15 @@ button.addEventListener("click", function() {
 function inventoryColReset() {
     inventory.style.background = "#3a3634";
     document.getElementById("space").style.background = "#3a3634";
+    mineArt.src = "Art/mineNotClickedArt.png";
 };
 button.addEventListener("mouseover", function() {
     button.style.backgroundColor = "#282524";
+    mineArt.src = "Art/mineHoveredArt.png";
 });
 button.addEventListener("mouseout", function() {
     button.style.backgroundColor = "#3a3634";
+    mineArt.src = "Art/mineNotClickedArt.png";
 });
 function resize() {
     button.style.width = "14vw";
@@ -1117,7 +1123,6 @@ function autoMining() {
 
 //Admin panel
 document.getElementById("adminB").addEventListener("click", function() {
-    let add = Number(document.getElementById("testT").value);
-    money += add;
+    money += 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;
     counter.innerHTML = "$" + Math.floor(money);
 });

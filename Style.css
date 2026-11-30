@@ -17,13 +17,14 @@ body {
     background-color: #3a3634;
     color: rgb(151, 128, 0);
     width: 14vw;
-    height: 28vh;
+    height: 14vw;
     position: fixed;
     left: 43vw;
     top: 43vh;
     border: groove;
     font-size: 3.75vw;
     border-width: 1vw;
+    cursor: pointer;
 }
 .shoptable {
     width: 25%;
