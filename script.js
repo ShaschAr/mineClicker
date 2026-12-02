@@ -26,6 +26,23 @@ const depth4 = document.getElementById("depth4");
 const depth5 = document.getElementById("depth5");
 const depthCost = document.getElementById("depthCost");
 const mineArt = document.getElementById("mineArt");
+const upgradeTable = document.getElementById("upgradeTable");
+const upg1 = document.getElementById("upg1");
+const upg2 = document.getElementById("upg2");
+const upg3 = document.getElementById("upg3");
+const upg4 = document.getElementById("upg4");
+const upg5 = document.getElementById("upg5");
+const upg6 = document.getElementById("upg6");
+const upg7 = document.getElementById("upg7");
+const upg8 = document.getElementById("upg8");
+const upg9 = document.getElementById("upg9");
+const upg10 = document.getElementById("upg10");
+const upg11 = document.getElementById("upg11");
+const upg12 = document.getElementById("upg12");
+const upg13 = document.getElementById("upg13");
+const upg14 = document.getElementById("upg14");
+const upg15 = document.getElementById("upg15");
+const upradeButton = document.getElementById("upgradeButton");
 let shovelCount = 0;
 let gloveCount = 0;
 let backpackCount = 0;
@@ -69,6 +86,7 @@ let depth3Cost = 75000;
 let depth4Cost = 100000;
 let depth5Cost = 1000000;
 let isMine = false;
+let isUpgradesOut = false;
 
 //inventory variables
 const inventory = document.getElementById("inventory");
@@ -571,11 +589,25 @@ inventory.addEventListener("click", function() {
         inventory.style.top = "88vh";
         document.getElementById("space").style.top = "88vh"
         isInventoryOut = false;
+        if (isUpgradesOut) {
+            upgradeButton.style.top = "66vh";
+            upgradeTable.style.top = "78vh";
+        } else {
+            upgradeButton.style.top = "88vh";
+            upgradeTable.style.top = "100vh";
+        }
     } else {
         slots.style.visibility = "visible";
         inventory.style.top = "66vh";
         document.getElementById("space").style.top = "66vh"
         isInventoryOut = true;
+        if (isUpgradesOut) {
+            upgradeButton.style.top = "44vh";
+            upgradeTable.style.top = "56vh";
+        } else {
+            upgradeButton.style.top = "66vh";
+            upgradeTable.style.top = "78vh";
+        }
     }
 });
         
@@ -1028,6 +1060,135 @@ upgradeButton.addEventListener("mouseenter", function() {
 upgradeButton.addEventListener("mouseout", function() {
     upgradeButton.style.backgroundColor = "#3a3634";
 });
+upgradeButton.addEventListener("click", function() {
+    if (isInventoryOut) {  
+        if (isUpgradesOut) {
+            upgradeButton.style.top = "66vh";
+            isUpgradesOut = false;
+            upgradeTable.style.visibility = "hidden";
+            upgradeTable.style.top = "78vh";
+        } else {
+            upgradeButton.style.top = "44vh";
+            isUpgradesOut = true;
+            upgradeTable.style.visibility = "visible";
+            upgradeTable.style.top = "56vh";
+        }
+    } else {
+        if (isUpgradesOut) {
+            upgradeButton.style.top = "88vh";
+            isUpgradesOut = false;
+            upgradeTable.style.visibility = "hidden";
+            upgradeTable.style.top = "100vh";
+        } else {
+            upgradeButton.style.top = "66vh";
+            isUpgradesOut = true;
+            upgradeTable.style.visibility = "visible";
+            upgradeTable.style.top = "78vh";
+        }
+    }
+});
+upg1.addEventListener("mouseenter", function() {
+    upg1.style.backgroundColor = "#282524";
+    upgradeCost.style.visibility = "visible";
+});
+upg1.addEventListener("mouseout", function() {
+    upg1.style.backgroundColor = "#3a3634";
+    upgradeCost.style.visibility = "hidden";
+});
+upg1.addEventListener("mousemove", (event) => {
+    upgradeCost.style.left = event.clientX + "px";
+    upgradeCost.style.top = event.clientY + "px";
+});
+upg2.addEventListener("mouseenter", function() {
+    upg2.style.backgroundColor = "#282524";
+    upgradeCost.style.visibility = "visible";
+});
+upg2.addEventListener("mouseout", function() {
+    upg2.style.backgroundColor = "#3a3634";
+    upgradeCost.style.visibility = "hidden";
+});
+upg2.addEventListener("mousemove", (event) => {
+    upgradeCost.style.left = event.clientX + "px";
+    upgradeCost.style.top = event.clientY + "px";
+});
+upg3.addEventListener("mouseenter", function() {
+    upg3.style.backgroundColor = "#282524";
+});
+upg3.addEventListener("mouseout", function() {
+    upg3.style.backgroundColor = "#3a3634";
+});
+upg4.addEventListener("mouseenter", function() {
+    upg4.style.backgroundColor = "#282524";
+});
+upg4.addEventListener("mouseout", function() {
+    upg4.style.backgroundColor = "#3a3634";
+});
+upg5.addEventListener("mouseenter", function() {
+    upg5.style.backgroundColor = "#282524";
+});
+upg5.addEventListener("mouseout", function() {
+    upg5.style.backgroundColor = "#3a3634";
+});
+upg6.addEventListener("mouseenter", function() {
+    upg6.style.backgroundColor = "#282524";
+});
+upg6.addEventListener("mouseout", function() {
+    upg6.style.backgroundColor = "#3a3634";
+});
+upg7.addEventListener("mouseenter", function() {
+    upg7.style.backgroundColor = "#282524";
+});
+upg7.addEventListener("mouseout", function() {
+    upg7.style.backgroundColor = "#3a3634";
+});
+upg8.addEventListener("mouseenter", function() {
+    upg8.style.backgroundColor = "#282524";
+});
+upg8.addEventListener("mouseout", function() {
+    upg8.style.backgroundColor = "#3a3634";
+});
+upg9.addEventListener("mouseenter", function() {
+    upg9.style.backgroundColor = "#282524";
+});
+upg9.addEventListener("mouseout", function() {
+    upg9.style.backgroundColor = "#3a3634";
+});
+upg10.addEventListener("mouseenter", function() {
+    upg10.style.backgroundColor = "#282524";
+});
+upg10.addEventListener("mouseout", function() {
+    upg10.style.backgroundColor = "#3a3634";
+});
+upg11.addEventListener("mouseenter", function() {
+    upg11.style.backgroundColor = "#282524";
+});
+upg11.addEventListener("mouseout", function() {
+    upg11.style.backgroundColor = "#3a3634";
+});
+upg12.addEventListener("mouseenter", function() {
+    upg12.style.backgroundColor = "#282524";
+});
+upg12.addEventListener("mouseout", function() {
+    upg12.style.backgroundColor = "#3a3634";
+});
+upg13.addEventListener("mouseenter", function() {
+    upg13.style.backgroundColor = "#282524";
+});
+upg13.addEventListener("mouseout", function() {
+    upg13.style.backgroundColor = "#3a3634";
+});
+upg14.addEventListener("mouseenter", function() {
+    upg14.style.backgroundColor = "#282524";
+});
+upg14.addEventListener("mouseout", function() {
+    upg14.style.backgroundColor = "#3a3634";
+});
+upg15.addEventListener("mouseenter", function() {
+    upg15.style.backgroundColor = "#282524";
+});
+upg15.addEventListener("mouseout", function() {
+    upg15.style.backgroundColor = "#3a3634";
+});
 
 //map
 map.addEventListener("mouseenter", function() {
@@ -1042,7 +1203,7 @@ map.addEventListener("click", function() {
 
 depth1.addEventListener("mouseenter", (event) => {
     depthCost.style.visibility = "visible";
-    depthCost.innerHTML = "Cost: $" + depth1Cost;
+    depthCost.innerHTML = "Owned";
 })
 depth1.addEventListener("mouseout", function() {
     depthCost.style.visibility = "hidden";
@@ -1053,6 +1214,10 @@ depth1.addEventListener("click", function() {
         depth = 1
         document.getElementById("mapArt").style.visibility = "hidden";
     }
+});
+depth1.addEventListener("mousemove", (e) => {
+    depthCost.style.left = e.clientX + "px";
+    depthCost.style.top = e.clientY + "px";
 });
 depth2.addEventListener("mouseenter", function() {
     depthCost.style.visibility = "visible";
@@ -1068,6 +1233,10 @@ depth2.addEventListener("click", function() {
         document.getElementById("mapArt").style.visibility = "hidden";
     }
 });
+depth2.addEventListener("mousemove", (e) => {
+    depthCost.style.left = e.clientX + "px";
+    depthCost.style.top = e.clientY + "px";
+});
 depth3.addEventListener("mouseenter", function() {
     depthCost.style.visibility = "visible";
     depthCost.innerHTML = "Cost: $" + depth3Cost;
@@ -1082,10 +1251,18 @@ depth3.addEventListener("click", function() {
         document.getElementById("mapArt").style.visibility = "hidden";
     }
 });
+depth3.addEventListener("mousemove", (e) => {
+    depthCost.style.left = e.clientX + "px";
+    depthCost.style.top = e.clientY + "px";
+});
 depth4.addEventListener("mouseenter", function() {
     depthCost.style.visibility = "visible";
     depthCost.innerHTML = "Cost: $" + depth4Cost;
 })
+depth4.addEventListener("mousemove", (e) => {
+    depthCost.style.left = e.clientX + "px";
+    depthCost.style.top = e.clientY + "px";
+});
 depth4.addEventListener("mouseout", function() {
     depthCost.style.visibility = "hidden";
 })
@@ -1109,6 +1286,10 @@ depth5.addEventListener("click", function() {
         depth = 5
         document.getElementById("mapArt").style.visibility = "hidden";
     }
+});
+depth5.addEventListener("mousemove", (e) => {
+    depthCost.style.left = e.clientX + "px";
+    depthCost.style.top = e.clientY + "px";
 });
 
 //automine

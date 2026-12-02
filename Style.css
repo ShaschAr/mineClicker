@@ -1,9 +1,13 @@
+html {
+    scrollbar-width: 1vw;
+}
 body {
     background-image: url("Art/backgroundArt.png");
     color: rgb(151, 128, 0);
     background-color: #635d59;
     background-attachment: fixed;
     scrollbar-width: none;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 .score {
     font-size: 5vw;
@@ -95,7 +99,6 @@ body {
     left: 80vw;
     font-size: 6vh;
     border-width: 1vw;
-    visibility: hidden;
 }
 .ops {
     position: fixed;
@@ -132,12 +135,35 @@ body {
 .depthCost {
     background-color: #3a3634;
     font-size: 4vh;
-    position: absolute;
+    position: fixed;
     text-align: center;
     border-style: groove;
     border-width: 0.75vw;
     visibility: hidden;
     pointer-events: none;
+}
+.upgradeTable {
+    position: fixed;
+    height: 22vh;
+    width: 20vw;
+    background-color: rgb(151, 128, 0);
+    top: 78vh;
+    border-style: groove;
+    border-width: 1vw;
+    left: 57vw;
+    width:43vw;
+    visibility: hidden;
+}
+.upgradeSlots {
+    background-color: #3a3634;
+    width: 4vw;
+}
+.upgradeCost {
+    position: fixed;
+    background-color: #3a3634;
+    border-style: groove;
+    border-width: 0.75vw;
+    visibility: hidden;
 }
 .test {
     position: fixed;

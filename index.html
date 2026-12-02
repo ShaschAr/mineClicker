@@ -11,7 +11,7 @@
     <button id="sell" class="sell">Sell</button>
 
     <table class = "shoptable">
-        <tr id= "shop1" style="background-color:#3a3634">
+        <tr id= "shop1" style="background-color:#3a3634;">
             <td>Shovel</td>
             <td>$50</td>
             <td id="shovelCount">0</td>
@@ -90,10 +90,6 @@
 
     <p id="ops" class="ops">Ore per second: 0</p>
     
-    <button class="upgradeButton" id="upgradeButton">
-        Upgrades
-    </button>
-    
     <button class="inventoryButton" id="inventory">Inventory</button>
     <p id = "space" class="space">0/40</p>
     <table class="inventoryTable" id="slots">
@@ -123,6 +119,33 @@
         </tr>
     </table>
     <button id="map" class="map">Map</button>
+    <button class="upgradeButton" id="upgradeButton">
+        Upgrades (WIP)
+    </button>
+    <table class="upgradeTable" id="upgradeTable">
+        <tr class="upgradeSlots">
+            <td id="upg1">Flyer</td>
+            <td id="upg2">Washer</td>
+            <td id="upg3">Conveyer</td>
+            <td id="upg4">SellButton1</td>
+            <td id="upg5">Coffee</td>
+        </tr>
+        <tr class="upgradeSlots">
+            <td id="upg6">Sponsorship</td>
+            <td id="upg7">Smelter</td>
+            <td id="upg8">Trucker</td>
+            <td id="upg9">SellButton2</td>
+            <td id="upg10">Health care</td>
+        </tr>
+        <tr class="upgradeSlots">
+            <td id="upg11">Advertisement</td>
+            <td id="upg12">Polisher</td>
+            <td id="upg13">Salesman</td>
+            <td id="upg14">SellButton3</td>
+            <td id="upg15">Paid Vacation</td>
+        </tr>
+    </table>
+    <p id="upgradeCost" class="upgradeCost">Cost: $0</p>
     <div class="mapContainer">
         <img src="Art/mapArt.png" class="mapArt" id="mapArt" usemap="#mineMap">
         <map name="mineMap">
@@ -136,4 +159,4 @@
     </div>
     <button id="adminB">Admin</button>
     <script src="script.js"></script>
-</body>>
+</body>
